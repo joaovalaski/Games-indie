@@ -1,0 +1,82 @@
+body{
+ background: black;
+ color:aqua;
+ Border 0px ;
+font-family: "Comic Neue", cursive;
+margin-bottom: 125px;
+    }
+
+    header{
+        border-bottom: solid 1px  rgb(13 15 175);
+        padding: 20px;
+        font-size: 30px;
+    }
+
+    .VideoPrincipal{
+        background-color: rgb(92 15 221);
+        padding-bottom: 75px;
+        padding-top: 75px;
+        justify-content: center;
+       display: flex;
+       padding-left: 20px;
+       padding-right: 20px;
+       color: rgb(94, 243, 193);
+    }
+    
+    .texto{
+        padding-right: 7%;
+    }
+
+    h1{
+        font-size: 45px;
+    }
+
+    p{
+        font-size: 25px;
+    }
+
+
+    .videoSecundario{
+display: flex;
+overflow-x: auto;
+gap: 15px;
+
+    }
+
+   .outros{
+padding-left: 20px;
+padding-right: 20px;
+margin-top: 45px;
+    }
+    .videoSecundario img{
+        opacity: 0.6;
+         height: 225px;
+    }
+
+      .videoSecundario img:hover{
+opacity: 1.0;
+border: 1px solid greenyellow;
+      }
+
+      h3 {
+        font-size: 50px;
+        justify-content: center;
+         padding-bottom: 35px;
+        padding-top: 25px;
+        justify-content: center;
+       display: flex;
+       padding-left: 20px;
+       padding-right: 20px;
+      }
+
+      .oque{
+     justify-content: center;
+         padding-bottom: 75px;
+        padding-top: 35px;
+        justify-content: center;
+       display: flex;
+       padding-left: 20px;
+       padding-right: 20px;
+
+      }
+
